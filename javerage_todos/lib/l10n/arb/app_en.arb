@@ -1,0 +1,35 @@
+{
+  "@@locale": "en",
+  "todosOverviewAppBarTitle": "Flutter Todos",
+  "@todosOverviewAppBarTitle": {
+    "description": "Title text shown in the AppBar of the Todos Overview Page"
+  },
+  "todosOverviewFilterTooltip": "Filter",
+  "todosOverviewFilterAll": "All",
+  "todosOverviewFilterActiveOnly": "Active only",
+  "todosOverviewFilterCompletedOnly": "Completed only",
+  "todosOverviewMarkAllCompleteButtonText": "Mark all complete",
+  "todosOverviewClearCompletedButtonText": "Clear completed",
+  "todosOverviewEmptyText": "No todos found with the selected filters.",
+  "todosOverviewTodoDeletedSnackbarText": "Todo \"{todoTitle}\" deleted.",
+  "@todosOverviewTodoDeletedSnackbarText": {
+    "placeholders": {
+      "todoTitle": {}
+    }
+  },
+  "todosOverviewUndoDeletionButtonText": "Undo",
+  "todosOverviewErrorSnackbarText": "An error occurred while loading todos.",
+  "todosOverviewOptionsTooltip": "Options",
+  "todosOverviewOptionsMarkAllComplete": "Mark all as completed",
+  "todosOverviewOptionsMarkAllIncomplete": "Mark all as incomplete",
+  "todosOverviewOptionsClearCompleted": "Clear completed",
+  "editTodoEditAppBarTitle": "Edit Todo",
+  "editTodoAddAppBarTitle": "Add Todo",
+  "editTodoTitleLabel": "Title",
+  "editTodoDescriptionLabel": "Description",
+  "editTodoSaveButtonTooltip": "Save changes",
+  "statsAppBarTitle": "Stats",
+  "statsCompletedTodoCountLabel": "Completed todos",
+  "statsActiveTodoCountLabel": "Active todos",
+  "counterAppBarTitle": "Counter"
+}
